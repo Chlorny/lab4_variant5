@@ -1,0 +1,19 @@
+body {
+    font-family: Montserrat, sans-serif;
+    text-align: center;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 30px auto;
+}
+
+td {
+    border: 1px solid black;
+    padding: 12px 20px;
+}
+
+tr:first-child {
+    background-color: #e5e5e5;
+    font-weight: bold;
+}
